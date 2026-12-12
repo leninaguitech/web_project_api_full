@@ -39,8 +39,8 @@ cae, y certificados HTTPS.
 
 ## URL de la aplicación
 
-- Sitio: https://tudominio.com
-- API: https://api.tudominio.com
+- Sitio: https://miaround.mooo.com
+- API: https://api-miaround.mooo.com
 
 ## Cómo ejecutarlo en tu computadora
 
