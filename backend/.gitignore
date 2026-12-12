@@ -1,0 +1,15 @@
+# Dependencias
+node_modules
+
+# Variables de entorno (solo existen en el servidor)
+.env
+
+# Registros de solicitudes y errores
+*.log
+logs
+npm-debug.log*
+
+# Archivos de sistema y ajustes de editor
+.DS_Store
+.idea
+.vscode

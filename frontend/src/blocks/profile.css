@@ -1,0 +1,134 @@
+.profile {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  /* La línea bajo el encabezado ahora la dibuja .header (también en /signin). */
+}
+
+.profile__container {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile__avatar-wrapper {
+  position: relative;
+  margin-top: 50px;
+  max-width: 170px;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.profile__avatar {
+  display: block;
+  border-radius: 50%;
+  max-width: 170px;
+  width: 100%;
+  /* Siempre cuadrado: así el círculo se conserva sin importar las
+     proporciones de la imagen; object-fit recorta en vez de deformar. */
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.profile__avatar-edit-button {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.5);
+  border: none;
+  border-radius: 50%;
+  opacity: 0;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.profile__avatar-wrapper:hover .profile__avatar-edit-button {
+  opacity: 1;
+}
+
+.profile__avatar-edit-icon {
+  width: 30px;
+  height: 30px;
+  filter: invert(1);
+}
+
+.profile__name {
+  max-width: 380px;
+  font-size: 2.5em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.profile__profession {
+  font-weight: normal;
+  font-size: 18px;
+  color: #ffffff;
+}
+
+.profile__edit-button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  position: relative;
+  bottom: 20px;
+  right: 25px;
+}
+
+.profile__edit-button:hover {
+  opacity: 0.5;
+}
+
+.profile__add-button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.profile__add-button:hover {
+  opacity: 0.5;
+}
+
+@media screen and (max-width: 750px) {
+  .profile__name {
+    max-width: 180px;
+    font-size: 1.8em;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-top: 1px solid #545454;
+  }
+
+  .profile__name {
+    max-width: 220px;
+    font-size: 1.5em;
+  }
+
+  .profile__profession {
+    margin: auto;
+  }
+
+  .profile__edit-button {
+    position: relative;
+    bottom: 65px;
+    left: 150px;
+  }
+
+  .profile__add-image {
+    max-width: 282px;
+  }
+}

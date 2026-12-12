@@ -1,0 +1,9 @@
+# Dependencias y resultados de construcción
+node_modules
+dist
+
+# Variables de entorno (solo existen en el servidor)
+.env
+
+# Registros
+*.log

@@ -1,0 +1,7 @@
+.page {
+  max-width: 1280px;
+  margin: auto;
+  background-color: #000000;
+  color: white;
+  font-family: "Inter", sans-serif;
+}

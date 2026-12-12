@@ -1,0 +1,99 @@
+.cards__list {
+  max-width: 880px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: auto;
+  line-height: 24px;
+}
+
+.cards__content {
+  max-width: 282px;
+  width: 100%;
+  max-height: 361px;
+  position: relative;
+}
+
+.cards__content-image {
+  max-width: 282px;
+  width: 100%;
+  height: 282px;
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+  margin-top: 40px;
+  margin-bottom: 0;
+  cursor: pointer;
+  object-fit: cover;
+}
+
+.cards__content-image:hover {
+  opacity: 0.85;
+}
+
+.cards__content-block {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  max-width: 282px;
+  background-color: white;
+  color: black;
+  font-weight: bold;
+  margin-top: 0;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  width: 100%;
+  height: 79px;
+}
+
+.cards__content-description {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.cards__content-like {
+  width: 25px;
+  height: 19px;
+  background: transparent url(../images/Vector.jpg) no-repeat;
+  background-size: 21px 18px;
+  border: none;
+}
+
+.cards__content-like:hover {
+  opacity: 0.6;
+  cursor: pointer;
+}
+
+.cards__content-like_active {
+  background-image: url(../images/blackHearth.png);
+  background-size: 21px 18px;
+}
+
+/* ── Botón trash ────────────────────────────────────────────── */
+.cards__trash-button {
+  display: none;
+  position: absolute;
+  top: 58px;
+  right: 15px;
+  width: 18px;
+  height: 20px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 1;
+}
+
+.cards__trash-button:hover {
+  opacity: 0.6;
+}
+
+.cards__trash-image {
+  width: 100%;
+  height: 100%;
+}
+
+.cards__content:hover .cards__trash-button {
+  display: block;
+}
