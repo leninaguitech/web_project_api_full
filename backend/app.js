@@ -30,12 +30,6 @@ app.use(express.json());
 // Registro de solicitudes (request.log): va antes de las rutas.
 app.use(requestLogger);
 
-// PRUEBA DE CAÍDA: BORRAR este bloque después de pasar la revisión.
-app.get('/crash-test', () => {
-  setTimeout(() => {
-    throw new Error('El servidor va a caer');
-  }, 0);
-});
 
 // Rutas públicas: registro e inicio de sesión.
 app.post('/signin', validateSignin, login);
